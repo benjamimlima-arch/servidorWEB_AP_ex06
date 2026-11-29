@@ -22,7 +22,7 @@ void handleRoot(){
   html += "<table border='1'>";
   html += "<tr><th>ID</th><th>Umidade</th><th>Temperatura</th><th>Sensacao Termica</th></tr>";
   for(int i = 0; i < contLeituras; i++){
-    html += "<tr><td>" + ultimasLeituras[i].clientID + "</td><td>" + ultimasLeituras[i].umidade + "</td><td>" + ultimasLeituras[i].temperatura + "</td><td>" + ultimasLeituras[i].sensacaoTermica + "</td></tr>";
+    html += "<tr><td>" + ultimasLeituras[i].clientID + "</td><td>" + ultimasLeituras[i].umidade + "</td><td>" + ultimasLeituras[i].temperatura + "</td><td>" + ultimasLeituras[i].sensacaoTermica + "</td><td></tr>";
   }
   html += "</table>";
   html += "</body></html>";
